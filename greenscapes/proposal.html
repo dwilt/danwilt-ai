@@ -796,6 +796,16 @@
     a { color: var(--accent); text-decoration: none; }
   }
   .print-brand { display: none; }
+  /* Mobile: give the project diagram more room */
+  @media (max-width: 640px) {
+    #project { padding-left: 1rem; padding-right: 1rem; }
+    #project .phase { padding: 1.5rem 1rem; }
+    #project .flow { padding: 0.9rem 0.7rem 0.8rem; margin-left: 0; margin-right: 0; }
+    #project .flow-engine { padding: 0.85rem 0.8rem; }
+    #project .flow-node { padding: 0.65rem 0.75rem; }
+    #project .flow-grid.io .flow-col:last-child .flow-row { display: contents; }
+    #project .flow-grid.io .flow-col:last-child .flow-arrow { order: -1; }
+  }
 </style>
 <script src="/analytics.js" defer></script>
 <script>
