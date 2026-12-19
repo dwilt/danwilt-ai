@@ -67,6 +67,7 @@
   .meta > div { display: flex; flex-direction: column; gap: 6px; }
   .meta p { margin: 0; font-size: 14px; line-height: 1.45; }
   .meta .when { font-weight: 500; }
+  .meta .with { color: var(--muted); margin-top: 4px; }
 
   .agenda { padding: 36px 56px 0; }
   .agenda > .label { padding-bottom: 10px; border-bottom: 1px solid var(--ink); }
@@ -115,6 +116,9 @@
       if (/[?&]me\b/.test(location.search)) { ph.opt_out_capturing(); return; }
       ph.register({ proposal: 'godshalls' });
       ph.capture('itinerary_viewed', { client: 'godshalls', doc: 'kickoff-itinerary' });
+      window.addEventListener('beforeprint', function () {
+        ph.capture('itinerary_printed', { client: 'godshalls', doc: 'kickoff-itinerary' });
+      });
     } catch (err) {}
   });
 </script>
@@ -135,6 +139,7 @@
     <div>
       <div class="label">WHO</div>
       <p>Jeremy Musser, Head of IT, plus the application, reports and software developers</p>
+      <p class="with">With Dan Wilt and <span style="white-space: nowrap">Jeremiah White</span></p>
     </div>
     <div>
       <div class="label">GOAL</div>
