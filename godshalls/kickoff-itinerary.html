@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Godshall's Kickoff Itinerary | Dan Wilt AI Consulting</title>
+<meta name="description" content="Agenda for the December 29 kickoff meeting with the Godshall's Quality Meats IT team.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;700;800&display=swap">
+<style>
+  :root {
+    --bg: #0a0e1a;
+    --ink: #0a0e1a;
+    --body: #3a3f55;
+    --muted: #4a5068;
+    --accent: #5b7fc7;
+    --accent-ink: #415891;
+    --rule: #d5dbea;
+    --chip-border: #b7c3e0;
+    --chip-ink: #2e3e66;
+    --mono: 'JetBrains Mono', ui-monospace, monospace;
+    --display: 'Plus Jakarta Sans', sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background-color: var(--bg);
+    background-image:
+      linear-gradient(rgba(91,127,199,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(91,127,199,0.06) 1px, transparent 1px);
+    background-size: 32px 32px;
+    font-family: Inter, -apple-system, sans-serif;
+    color: var(--ink);
+    padding: 48px 16px;
+  }
+  .page {
+    width: 100%;
+    max-width: 816px;
+    min-height: 1056px;
+    margin: 0 auto;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 50px rgba(0,0,0,0.45);
+  }
+  .label { font-family: var(--mono); font-size: 12px; letter-spacing: 1.6px; color: var(--accent-ink); }
+  .sep { color: var(--accent); }
+
+  header {
+    background-color: var(--bg);
+    background-image:
+      linear-gradient(rgba(91,127,199,0.09) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(91,127,199,0.09) 1px, transparent 1px);
+    background-size: 32px 32px;
+    padding: 32px 56px 30px;
+    border-bottom: 3px solid var(--accent);
+    display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;
+  }
+  .wordmark { font-family: var(--mono); font-size: 15px; font-weight: 600; letter-spacing: 1.5px; color: #e8eaf0; text-decoration: none; }
+  .wordmark span { color: var(--accent); }
+  .kicker { font-family: var(--mono); font-size: 12px; letter-spacing: 1.8px; color: #c0cce8; }
+
+  .meta { padding: 34px 56px 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+  .meta > div { display: flex; flex-direction: column; gap: 6px; }
+  .meta p { margin: 0; font-size: 14px; line-height: 1.45; }
+  .meta .when { font-weight: 500; }
+
+  .agenda { padding: 36px 56px 0; }
+  .agenda > .label { padding-bottom: 10px; border-bottom: 1px solid var(--ink); }
+  .row { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px; padding: 17px 0; border-bottom: 1px solid var(--rule); }
+  .time { font-family: var(--mono); font-size: 12px; line-height: 1.6; color: var(--muted); }
+  .row h2 { margin: 0 0 3px; font-family: var(--display); font-size: 17px; font-weight: 700; }
+  .row h2 small { font-family: Inter, sans-serif; font-size: 13px; font-weight: 500; color: var(--accent-ink); }
+  .row p { margin: 0; font-size: 14px; line-height: 1.45; color: var(--body); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+  .chips li { font-family: var(--mono); font-size: 12px; padding: 3px 8px; border: 1px solid var(--chip-border); color: var(--chip-ink); }
+
+  footer { margin-top: auto; padding: 40px 56px 36px; }
+  footer > div {
+    border-top: 1px solid var(--rule); padding-top: 14px;
+    display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+    font-family: var(--mono); font-size: 12px; letter-spacing: 0.6px; color: var(--muted);
+  }
+  footer strong { color: var(--ink); font-weight: 600; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent-ink); }
+
+  @media (max-width: 680px) {
+    body { padding: 0; }
+    .page { min-height: 0; box-shadow: none; }
+    header, .meta, .agenda, footer { padding-left: 24px; padding-right: 24px; }
+    .meta { grid-template-columns: 1fr; gap: 18px; }
+    .row { grid-template-columns: 1fr; gap: 6px; }
+    .time br { display: none; }
+    .time .dur::before { content: " · "; }
+  }
+
+  @page { size: letter; margin: 0; }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .page { width: 8.5in; max-width: none; height: 11in; min-height: 0; box-shadow: none; overflow: hidden; }
+    header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+<script src="/analytics.js" defer></script>
+<script>
+  // View tracking (PostHog via /analytics.js). Visit with ?me once to stop tracking your own views in that browser.
+  window.addEventListener('load', function () {
+    var ph = window.posthog;
+    if (!ph || !ph.capture) return;
+    try {
+      if (/[?&]me\b/.test(location.search)) { ph.opt_out_capturing(); return; }
+      ph.register({ proposal: 'godshalls' });
+      ph.capture('itinerary_viewed', { client: 'godshalls', doc: 'kickoff-itinerary' });
+    } catch (err) {}
+  });
+</script>
+</head>
+<body>
+<main class="page">
+
+  <header>
+    <a class="wordmark" href="https://danwilt.ai">danwilt<span>.ai</span></a>
+    <div class="kicker">KICKOFF <span class="sep">::</span> GODSHALL'S QUALITY MEATS</div>
+  </header>
+
+  <section class="meta">
+    <div>
+      <div class="label">WHEN</div>
+      <p class="when">Tuesday, Dec 29, 2026<br>1:00–2:00 PM</p>
+    </div>
+    <div>
+      <div class="label">WHO</div>
+      <p>Jeremy Musser, Head of IT, plus the application, reports and software developers</p>
+    </div>
+    <div>
+      <div class="label">GOAL</div>
+      <p>Understand how your tech is set up, who owns what, and what it all does.</p>
+    </div>
+  </section>
+
+  <section class="agenda">
+    <div class="label">AGENDA <span class="sep">::</span> 60 MIN</div>
+
+    <div class="row">
+      <div class="time">01 · 1:00<br><span class="dur">5 min</span></div>
+      <div>
+        <h2>Intros</h2>
+        <p>Who I am, why I'm here, and what happens after today.</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="time">02 · 1:05<br><span class="dur">15 min</span></div>
+      <div>
+        <h2>The big picture <small>· Jeremy</small></h2>
+        <p>How tech runs Godshall's, start to finish. We'll follow one customer order from the moment it comes in until it ships, and look at every system it touches along the way.</p>
+        <ul class="chips">
+          <li>Core systems</li>
+          <li>Built vs. bought</li>
+          <li>What it runs on</li>
+          <li>Server vs. Microsoft 365</li>
+          <li>Data rules</li>
+          <li>What a win looks like</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="time">03 · 1:20<br><span class="dur">20 min</span></div>
+      <div>
+        <h2>Who owns what <small>· each developer, about 6 min</small></h2>
+        <p>The apps, reports and scripts you build and support, what they're built on, and how a change gets from your machine onto the server today.</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="time">04 · 1:40<br><span class="dur">10 min</span></div>
+      <div>
+        <h2>AI today <small>· application developer</small></h2>
+        <p>A quick look at the AI tools you use now and what you've built with them.</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="time">05 · 1:50<br><span class="dur">10 min</span></div>
+      <div>
+        <h2>Wrap-up and next steps</h2>
+        <p>What I heard, plus setting up 1:1 follow-ups with each dev and the networking team.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div>
+      <span><strong>Dan Wilt</strong> · AI Audit &amp; Training</span>
+      <span><a href="mailto:dan@danwilt.ai">dan@danwilt.ai</a> · <a href="tel:+14844723134">484.472.3134</a> · <a href="https://danwilt.ai">danwilt.ai</a></span>
+    </div>
+  </footer>
+
+</main>
+</body>
+</html>
